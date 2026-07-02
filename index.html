@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, interactive-widget=overlays-content" />
+
+	<title>나만의 악보 만들기</title>
+
+	<!-- <script src="./tone.js"></script> -->
+	<!-- <script src="https://unpkg.com/tone"></script> -->
+	<link href="css/index.css" rel="stylesheet">
+</head>
+
+<body>
+	<div id="wrap" class="root hidden">
+		<img src="" alt="">
+		<section class="controller">
+			<div class="mark-0"></div>
+			<div class="item-container item-container-0">
+				<div class="item item-0" data-beat="0.25"></div>
+				<div class="item item-1" data-beat="0.5"></div>
+				<div class="item item-2" data-beat="0.75"></div>
+				<div class="item item-3" data-beat="1"></div>
+				<div class="item item-4" data-beat="1.5"></div>
+				<div class="item item-5" data-beat="2"></div>
+				<div class="item item-6" data-beat="3"></div>
+				<div class="item item-7" data-beat="4"></div>
+			</div>
+			<div class="mark-1"></div>
+			<div class="item-container item-container-1">
+				<div class="item item-0" data-beat="0.25"></div>
+				<div class="item item-1" data-beat="0.5"></div>
+				<div class="item item-2" data-beat="0.75"></div>
+				<div class="item item-3" data-beat="1"></div>
+				<div class="item item-4" data-beat="1.5"></div>
+				<div class="item item-5" data-beat="2"></div>
+				<div class="item item-6" data-beat="3"></div>
+				<div class="item item-7" data-beat="4"></div>
+			</div>
+			<div class="mark-2"></div>
+			<div class="btn-delete-container">
+				<div class="btn-delete"></div>
+				<div class="btn-delete-all"></div>
+			</div>
+		</section>
+		<main class="main">
+			<div class="sheet">
+				<div class="sect sect-0">
+					<div class="area-container">
+						<div class="area area-0" data-scale="upper-ra" data-reverse="1"></div>
+						<div class="area area-1" data-scale="upper-sol" data-reverse="1"></div>
+						<div class="area area-2" data-scale="upper-pa" data-reverse="1" data-line="1"></div>
+						<div class="area area-3" data-scale="upper-mi" data-reverse="1"></div>
+						<div class="area area-4" data-scale="upper-re" data-reverse="1" data-line="1"></div>
+						<div class="area area-5" data-scale="upper-do" data-reverse="1"></div>
+						<div class="area area-6" data-scale="si" data-reverse="1" data-line="1"></div>
+						<div class="area area-7" data-scale="ra"></div>
+						<div class="area area-8" data-scale="sol" data-line="1"></div>
+						<div class="area area-9" data-scale="pa"></div>
+						<div class="area area-10" data-scale="mi" data-line="1"></div>
+						<div class="area area-11" data-scale="re"></div>
+						<div class="area area-12" data-scale="do"></div>
+						<div class="area area-13" data-scale="under-si"></div>
+						<div class="area area-14" data-scale="under-ra"></div>
+					</div>
+					<div class="note-container"></div>
+				</div>
+				<div class="sect sect-1">
+					<div class="area-container">
+						<div class="area area-0" data-scale="upper-ra" data-reverse="1"></div>
+						<div class="area area-1" data-scale="upper-sol" data-reverse="1"></div>
+						<div class="area area-2" data-scale="upper-pa" data-reverse="1" data-line="1"></div>
+						<div class="area area-3" data-scale="upper-mi" data-reverse="1"></div>
+						<div class="area area-4" data-scale="upper-re" data-reverse="1" data-line="1"></div>
+						<div class="area area-5" data-scale="upper-do" data-reverse="1"></div>
+						<div class="area area-6" data-scale="si" data-reverse="1" data-line="1"></div>
+						<div class="area area-7" data-scale="ra"></div>
+						<div class="area area-8" data-scale="sol" data-line="1"></div>
+						<div class="area area-9" data-scale="pa"></div>
+						<div class="area area-10" data-scale="mi" data-line="1"></div>
+						<div class="area area-11" data-scale="re"></div>
+						<div class="area area-12" data-scale="do"></div>
+						<div class="area area-13" data-scale="under-si"></div>
+						<div class="area area-14" data-scale="under-ra"></div>
+					</div>
+					<div class="note-container"></div>
+				</div>
+				<div class="sect sect-2">
+					<div class="area-container">
+						<div class="area area-0" data-scale="upper-ra" data-reverse="1"></div>
+						<div class="area area-1" data-scale="upper-sol" data-reverse="1"></div>
+						<div class="area area-2" data-scale="upper-pa" data-reverse="1" data-line="1"></div>
+						<div class="area area-3" data-scale="upper-mi" data-reverse="1"></div>
+						<div class="area area-4" data-scale="upper-re" data-reverse="1" data-line="1"></div>
+						<div class="area area-5" data-scale="upper-do" data-reverse="1"></div>
+						<div class="area area-6" data-scale="si" data-reverse="1" data-line="1"></div>
+						<div class="area area-7" data-scale="ra"></div>
+						<div class="area area-8" data-scale="sol" data-line="1"></div>
+						<div class="area area-9" data-scale="pa"></div>
+						<div class="area area-10" data-scale="mi" data-line="1"></div>
+						<div class="area area-11" data-scale="re"></div>
+						<div class="area area-12" data-scale="do"></div>
+						<div class="area area-13" data-scale="under-si"></div>
+						<div class="area area-14" data-scale="under-ra"></div>
+					</div>
+					<div class="note-container"></div>
+				</div>
+				<div class="sect sect-3">
+					<div class="area-container">
+						<div class="area area-0" data-scale="upper-ra" data-reverse="1"></div>
+						<div class="area area-1" data-scale="upper-sol" data-reverse="1"></div>
+						<div class="area area-2" data-scale="upper-pa" data-reverse="1" data-line="1"></div>
+						<div class="area area-3" data-scale="upper-mi" data-reverse="1"></div>
+						<div class="area area-4" data-scale="upper-re" data-reverse="1" data-line="1"></div>
+						<div class="area area-5" data-scale="upper-do" data-reverse="1"></div>
+						<div class="area area-6" data-scale="si" data-reverse="1" data-line="1"></div>
+						<div class="area area-7" data-scale="ra"></div>
+						<div class="area area-8" data-scale="sol" data-line="1"></div>
+						<div class="area area-9" data-scale="pa"></div>
+						<div class="area area-10" data-scale="mi" data-line="1"></div>
+						<div class="area area-11" data-scale="re"></div>
+						<div class="area area-12" data-scale="do"></div>
+						<div class="area area-13" data-scale="under-si"></div>
+						<div class="area area-14" data-scale="under-ra"></div>
+					</div>
+					<div class="note-container"></div>
+				</div>
+			</div>
+
+			<!-- <div class="input-box input-title">
+				<label for="title">제목을 입력하세요.</label>
+				<input id="title" class="input" type="text" />
+			</div>
+
+			<div class="writing-group writing-group-0">
+				<div class="input-box input-name-0">
+					<label for="name-0">이름</label>
+					<input id="name-0" class="input" type="text" />
+				</div>
+				<span>작사</span>
+			</div>
+
+			<div class="writing-group writing-group-1">
+				<div class="input-box input-name-1">
+					<label for="name-1">이름</label>
+					<input id="name-1" class="input" type="text" />
+				</div>
+				<span>작곡</span>
+			</div>
+
+			<div class="input-box input-lyric input-lyric-0">
+				<label for="lyric-0">노랫말을 입력하세요.</label>
+				<input id="lyric-0" class="input" type="text" />
+			</div>
+
+			<div class="input-box input-lyric input-lyric-1">
+				<label for="lyric-1">노랫말을 입력하세요.</label>
+				<input id="lyric-1" class="input" type="text" />
+			</div>
+
+			<div class="input-box input-lyric input-lyric-2">
+				<label for="lyric-2">노랫말을 입력하세요.</label>
+				<input id="lyric-2" class="input" type="text" />
+			</div>
+
+			<div class="input-box input-lyric input-lyric-3">
+				<label for="lyric-3">노랫말을 입력하세요.</label>
+				<input id="lyric-3" class="input" type="text" />
+			</div> -->
+		</main>
+
+		<!-- <div class="btn-save"></div> -->
+
+		<div class="control-layout">
+			<div class="control-container">
+				<div class="text">듣기</div>
+				<button class="btn-play disable" type="button"></button>
+				<button class="btn-stop disable" type="button"></button>
+			</div>
+		</div>
+
+		<div class="popup-alert hidden">
+			<div class="inner">
+				<div class="btn-popup-alert"></div>
+			</div>
+		</div>
+
+		<div class="popup-info hidden-"></div>
+	</div>
+
+
+
+	<!--
+
+	<script src="js/index.ver.원본.js"></script> -->
+	<!-- <script src="js/index.ver.beautify.js"></script> -->
+
+	<!-- step3 -->
+	<!-- <script src="js/vendor.js"></script>
+	<script src="js/index.old2.라이브러리 걷어내기중.js"></script> -->
+
+	<!-- step4 -->
+	<!-- <script src="js/data.js"></script> -->
+	<!-- <script src="js/index.js"></script> -->
+
+	<!-- 원본 -->
+	<!-- <script defer src="js/v0_vendor.beautify.js"></script>
+	<script defer src="js/v0_index.beautify.js"></script> -->
+
+	<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CSSRulePlugin.js" integrity="sha512-pABQQcky5W8R2/HO28wHvwXSk+ZRXP8uIUcE4B/L9AUzyt7jp+Zf+y5au3CFzf275tWID6IbsExUcQzfs6Z5TA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script> -->
+
+	<script defer src="js/v0_vendor.beautify.js"></script>
+
+	<script defer src="js/v1_note_svg.js"></script>
+	<script defer src="js/v1_note_wav.js"></script>
+	<!-- <script defer src="js/v1_sub_function.js"></script> -->
+	<script defer src="js/v1_index.beautify.js"></script>
+
+
+
+</body>
+
+</html>
