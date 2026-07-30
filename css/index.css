@@ -3,8 +3,15 @@
 :after {
     box-sizing: border-box;
     background-repeat: no-repeat;
-    /* outline: 1px solid black; */
+    outline: 1px solid black;
 }
+
+.area-container *,
+.note-container * {
+    outline: none;
+}
+
+
 
 :before,
 :after {
